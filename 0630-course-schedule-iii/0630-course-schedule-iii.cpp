@@ -8,9 +8,9 @@ public:
         priority_queue<int> pq;
         int currTime = 0;
 
-        for (const auto& course : courses) {
-            int duration = course[0];
-            int lastDay = course[1];
+        for (int i = 0; i < courses.size(); i++) {
+            int duration = courses[i][0];
+            int lastDay = courses[i][1];
 
             if (currTime + duration <= lastDay) {
                 currTime += duration;
