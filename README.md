@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/foram-amipara/DSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/foram-amipara/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/foram-amipara/DSA/tree/master/0739-daily-temperatures) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/foram-amipara/DSA/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/foram-amipara/DSA/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/foram-amipara/DSA/tree/master/0875-koko-eating-bananas) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/foram-amipara/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/foram-amipara/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/foram-amipara/DSA/tree/master/0704-binary-search) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/foram-amipara/DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/foram-amipara/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/foram-amipara/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/foram-amipara/DSA/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/foram-amipara/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/foram-amipara/DSA/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/foram-amipara/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/foram-amipara/DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/foram-amipara/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -508,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/foram-amipara/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0630-course-schedule-iii](https://github.com/foram-amipara/DSA/tree/master/0630-course-schedule-iii) |
 | [0743-network-delay-time](https://github.com/foram-amipara/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/foram-amipara/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/foram-amipara/DSA/tree/master/0912-sort-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/foram-amipara/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -631,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/foram-amipara/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/foram-amipara/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/foram-amipara/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/foram-amipara/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/foram-amipara/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/foram-amipara/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -777,6 +782,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/foram-amipara/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/foram-amipara/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/foram-amipara/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/foram-amipara/DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/foram-amipara/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/foram-amipara/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -860,6 +866,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/foram-amipara/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/foram-amipara/DSA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/foram-amipara/DSA/tree/master/0695-max-area-of-island) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/foram-amipara/DSA/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/foram-amipara/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/foram-amipara/DSA/tree/master/1020-number-of-enclaves) |
@@ -918,6 +925,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/foram-amipara/DSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/foram-amipara/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/foram-amipara/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/foram-amipara/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -962,4 +970,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/foram-amipara/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/foram-amipara/DSA/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
