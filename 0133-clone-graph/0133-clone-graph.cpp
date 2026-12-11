@@ -21,32 +21,25 @@ public:
 
 class Solution {
 public:
-unordered_map<Node*,Node*> mp;
     Node* cloneGraph(Node* node) {
         if(!node){
             return NULL;
         }
-        if(mp.find(node)!=mp.end()){
-            return mp[node];
-
-        }
-        Node* copy=new Node(node->val);
-        mp[node]=copy;
-
-        for(Node* neig : node->neighbors){
-            copy->neighbors.push_back(cloneGraph(neig));
-        }
-
-        return copy;
+        vector<Node*> vis(101,NULL);
+        return dfs(node,vis);
 
     }
+    Node* dfs(Node* node,vector<Node*>& vis){
+        Node *copy=new Node(node->val);
+        vis[node->val]=copy;
+        for (Node* neig : node->neighbors) {
+            if (vis[neig->val] == nullptr) {
+                copy->neighbors.push_back(dfs(neig, vis));
+            } else {
+                copy->neighbors.push_back(vis[neig->val]);
+            }
+        }
+        return copy;
+    }
 };
-
-
-
-
-
-
-
-
 
