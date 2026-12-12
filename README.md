@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/foram-amipara/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/foram-amipara/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/foram-amipara/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/foram-amipara/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/foram-amipara/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/foram-amipara/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/foram-amipara/DSA/tree/master/0435-non-overlapping-intervals) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/foram-amipara/DSA/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/foram-amipara/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/foram-amipara/DSA/tree/master/0152-maximum-product-subarray) |
+| [0322-coin-change](https://github.com/foram-amipara/DSA/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/foram-amipara/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/foram-amipara/DSA/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/foram-amipara/DSA/tree/master/0542-01-matrix) |
@@ -804,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/foram-amipara/DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/foram-amipara/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/foram-amipara/DSA/tree/master/0207-course-schedule) |
+| [0322-coin-change](https://github.com/foram-amipara/DSA/tree/master/0322-coin-change) |
 | [0433-minimum-genetic-mutation](https://github.com/foram-amipara/DSA/tree/master/0433-minimum-genetic-mutation) |
 | [0542-01-matrix](https://github.com/foram-amipara/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/foram-amipara/DSA/tree/master/0547-number-of-provinces) |
@@ -1038,4 +1041,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/foram-amipara/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/foram-amipara/DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/foram-amipara/DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
